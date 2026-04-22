@@ -1,0 +1,6 @@
+{
+  "name": "MindMirror (心镜)",
+  "description": "心镜 (MindMirror) 是一款个人心理诊疗类APP，结合AI情感分析与CBT认知行为疗法，为您提供深度倾诉、情绪诊断、个性化改进方案及心理健康追踪，助您听见内心的声音，照见真实的改变。",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["AI Emotion Analysis", "CBT Therapy Framework", "Mental Health Tracking"]
+}
